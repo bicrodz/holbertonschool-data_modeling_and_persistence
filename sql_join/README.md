@@ -4,3 +4,4 @@
 - `4-courses-and-students.sql`: LEFT JOIN courses with enrollments and students, including courses without students.
 - `5-students-with-enrollments.sql`: students enrolled in at least one course, using a subquery with IN.
 - `6-courses-above-average.sql`: courses with more enrollments than the average per course (GROUP BY, COUNT, subquery).
+- `7-course-enrollment-count.sql`: count enrollments per course with LEFT JOIN, including courses with 0.
