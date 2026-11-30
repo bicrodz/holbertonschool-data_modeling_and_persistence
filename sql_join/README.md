@@ -5,3 +5,4 @@
 - `5-students-with-enrollments.sql`: students enrolled in at least one course, using a subquery with IN.
 - `6-courses-above-average.sql`: courses with more enrollments than the average per course (GROUP BY, COUNT, subquery).
 - `7-course-enrollment-count.sql`: count enrollments per course with LEFT JOIN, including courses with 0.
+- `8-15-*.sql`: integration scenarios on academy.db (joins, LEFT JOIN, GROUP BY, subqueries, DISTINCT).
