@@ -5,3 +5,4 @@
 - `4-filter_*.sql`: filter rows with WHERE using exact value, comparison, AND and OR.
 - `5-update_*.sql`: update rows by id, by condition and with a compound AND condition.
 - `6-delete_*.sql`: delete rows by id, by condition and with a compound AND condition.
+- `7-*.sql`: sort results with ORDER BY (ASC/DESC) and restrict them with LIMIT.
