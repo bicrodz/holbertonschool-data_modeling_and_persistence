@@ -1,3 +1,4 @@
 - `0-create_table.sql`: create the books table with a primary key and NOT NULL constraints.
 - `1-insert_data.sql`: insert the 5 base books with explicit column names.
 - `2-select_all.sql`: retrieve all columns and rows from the books table.
+- `3-select_columns.sql`: retrieve only the title and price of every book.
