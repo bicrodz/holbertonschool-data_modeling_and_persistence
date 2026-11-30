@@ -4,3 +4,4 @@
 - `3-select_columns.sql`: retrieve only the title and price of every book.
 - `4-filter_*.sql`: filter rows with WHERE using exact value, comparison, AND and OR.
 - `5-update_*.sql`: update rows by id, by condition and with a compound AND condition.
+- `6-delete_*.sql`: delete rows by id, by condition and with a compound AND condition.
