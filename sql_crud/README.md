@@ -7,3 +7,4 @@
 - `6-delete_*.sql`: delete rows by id, by condition and with a compound AND condition.
 - `7-*.sql`: sort results with ORDER BY (ASC/DESC) and restrict them with LIMIT.
 - `8-*.sql`: summarize data with COUNT, AVG, MAX, SUM and MIN.
+- `9-*.sql`: group rows with GROUP BY and apply COUNT, AVG and SUM per group.
