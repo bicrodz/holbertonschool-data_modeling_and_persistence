@@ -1,1 +1,2 @@
 - `0-create_table.sql`: create the books table with a primary key and NOT NULL constraints.
+- `1-insert_data.sql`: insert the 5 base books with explicit column names.
