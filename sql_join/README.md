@@ -1,0 +1,1 @@
+- `1-books-with-authors.sql`: INNER JOIN books with authors, ordered by title.
