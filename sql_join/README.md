@@ -1,2 +1,3 @@
 - `1-books-with-authors.sql`: INNER JOIN books with authors, ordered by title.
 - `2-authors-with-books.sql`: LEFT JOIN authors with books, including authors without books.
+- `3-students-and-courses.sql`: join students, enrollments and courses (many-to-many).
