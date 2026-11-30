@@ -1,0 +1,1 @@
+- `0-create_table.sql`: create the books table with a primary key and NOT NULL constraints.
