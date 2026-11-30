@@ -8,3 +8,4 @@
 - `7-*.sql`: sort results with ORDER BY (ASC/DESC) and restrict them with LIMIT.
 - `8-*.sql`: summarize data with COUNT, AVG, MAX, SUM and MIN.
 - `9-*.sql`: group rows with GROUP BY and apply COUNT, AVG and SUM per group.
+- `10-*.sql`: integrative queries translating user requirements into SELECT, UPDATE, DELETE and GROUP BY.
